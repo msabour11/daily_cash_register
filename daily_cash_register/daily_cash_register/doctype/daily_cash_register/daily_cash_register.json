@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-02-20 04:18:57.583813",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ke0n",
+  "amended_from",
+  "section_break_uxdz",
+  "naming_series",
+  "date_from",
+  "column_break_ukqm",
+  "date_to",
+  "section_break_nsuc",
+  "cash_account",
+  "column_break_wuta",
+  "account_balance",
+  "daily_cash_register_detail_section",
+  "cash_movement"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ke0n",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Daily Cash Register",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_uxdz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Report Number",
+   "options": "DCR-.######"
+  },
+  {
+   "fieldname": "date_from",
+   "fieldtype": "Date",
+   "label": "Date From"
+  },
+  {
+   "fieldname": "column_break_ukqm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_to",
+   "fieldtype": "Date",
+   "label": "Date To"
+  },
+  {
+   "fieldname": "section_break_nsuc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cash_account",
+   "fieldtype": "Link",
+   "label": "Cash Account",
+   "link_filters": "[[\"Account\",\"account_type\",\"=\",\"Cash\"]]",
+   "options": "Account"
+  },
+  {
+   "fieldname": "column_break_wuta",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_balance",
+   "fieldtype": "Currency",
+   "label": "Account Balance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "daily_cash_register_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Daily Cash Register Detail"
+  },
+  {
+   "fieldname": "cash_movement",
+   "fieldtype": "Table",
+   "label": "Cash Movement",
+   "options": "Daily Cash Register Detail"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-02-20 04:26:51.137985",
+ "modified_by": "Administrator",
+ "module": "Daily Cash Register",
+ "name": "Daily Cash Register",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
